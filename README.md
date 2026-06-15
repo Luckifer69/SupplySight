@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # ​ SupplySight
 
 ![Node.js](https://img.shields.io/badge/Node.js-16.x-green?logo=node.js)
@@ -171,3 +172,7 @@ All core functionalities are fully implemented and tested, including:
 - Secure CORS configuration  
 - Environment-based sensitive data management  
 - Comprehensive error handling preventing data leaks  
+=======
+# SupplySight
+SupplySight is an ML-powered inventory management platform providing real-time stock visibility, demand forecasting, automated restocking, and geospatial analytics for fast-commerce businesses.
+>>>>>>> 14ad2209a4a62d61766a68bc624d450cc3ebec51
